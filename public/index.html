@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basit | Backend Developer</title>
+<meta name="description" content="Basit (Abdulbasit Salah), backend developer in Erbil, Iraq, with about 5 years of Laravel and Java/Spring Boot experience.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Basit | Backend Developer">
+<meta property="og:description" content="Basit (Abdulbasit Salah), backend developer in Erbil, Iraq, with about 5 years of Laravel and Java/Spring Boot experience.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#07101f">
+<script>
+/* Runs before first paint so the wrong theme never flashes. */
+(function () {
+  var pref = 'auto';
+  try { pref = localStorage.getItem('theme-pref') || 'auto'; } catch (e) {}
+  if (pref !== 'light' && pref !== 'dark') pref = 'auto';
+  var h = new Date().getHours();
+  var theme = pref === 'auto' ? (h >= 6 && h < 18 ? 'light' : 'dark') : pref;
+  var root = document.documentElement;
+  root.dataset.theme = theme;
+  root.dataset.pref = pref;
+  document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#faf7f0' : '#07101f';
+})();
+</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-skip>Skip to content</a>
+
+<header class="bar">
+  <a class="brand" href="#hero">Basit</a>
+  <nav class="topnav" aria-label="Sections"></nav>
+  <span class="hop" aria-hidden="true">GET /</span>
+  <button class="menu-btn" type="button" aria-haspopup="dialog" aria-controls="sheet">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><span>Menu</span>
+  </button>
+  <button class="theme-btn" type="button">
+    <svg viewBox="0 0 48 48" aria-hidden="true">
+      <mask id="bite"><rect width="48" height="48" fill="#fff"/><circle class="bite" cx="46" cy="4" r="11" fill="#000"/></mask>
+      <g class="stars"><path d="M9 8l1.2 3 3 1.2-3 1.2L9 16.400l-1.2-3-3-1.2 3-1.2z"/><circle cx="39" cy="38" r="1.7"/><circle cx="8" cy="34" r="1.3"/></g>
+      <g class="rays"><path d="M24 5v5M24 38v5M5 24h5M38 24h5M10.600 10.600l3.500 3.500M33.900 33.900l3.500 3.500M37.400 10.600l-3.500 3.500M14.100 33.900l-3.500 3.500"/></g>
+      <circle class="orb" cx="24" cy="24" r="9" mask="url(#bite)"/>
+    </svg>
+    <b class="auto-badge" aria-hidden="true">A</b>
+  </button>
+</header>
+
+<dialog id="sheet" aria-label="Menu">
+  <nav aria-label="Sections"></nav>
+  <fieldset class="modes">
+    <legend>Theme</legend>
+    <label><input type="radio" name="mode-sheet" value="auto"><span>Auto</span></label>
+    <label><input type="radio" name="mode-sheet" value="light"><span>Light</span></label>
+    <label><input type="radio" name="mode-sheet" value="dark"><span>Dark</span></label>
+  </fieldset>
+  <button type="button" class="btn ghost close-sheet">Close menu</button>
+</dialog>
+
+<p class="sample-note" hidden>Draft preview: some details are still waiting for confirmation.</p>
+
+<main id="main" tabindex="-1">
+  <div id="status" class="status" role="status">Loading portfolio…</div>
+  <div id="home" hidden>
+    <svg class="trace" aria-hidden="true"><path class="trace-base"/><path class="trace-live"/><path class="trace-comet"/><g class="trace-nodes"></g><g class="packet"><circle class="halo" r="11"/><circle class="core" r="5"/></g></svg>
+  </div>
+  <article id="detail" hidden></article>
+</main>
+
+<footer class="foot">
+  <fieldset class="modes">
+    <legend>Theme</legend>
+    <label><input type="radio" name="mode-foot" value="auto"><span>Auto</span></label>
+    <label><input type="radio" name="mode-foot" value="light"><span>Light</span></label>
+    <label><input type="radio" name="mode-foot" value="dark"><span>Dark</span></label>
+  </fieldset>
+</footer>
+
+<noscript><p class="status">This portfolio needs JavaScript to show its content.</p></noscript>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/trace.js"></script>
+<script src="js/features.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

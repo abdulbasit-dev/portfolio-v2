@@ -1,0 +1,291 @@
+{
+  "draft": true,
+  "name": "Basit",
+  "location": "Erbil, Iraq",
+  "headline": "I build systems, websites and mobile apps.",
+  "intro": "About 5 years of Laravel and Java/Spring Boot backend experience, with fintech and banking as one focus area.",
+  "photo": "",
+  "about": [
+    "I'm Basit, based in Erbil, Iraq. I build systems, websites and mobile apps.",
+    "My backend experience is in Laravel and Java/Spring Boot. Fintech and banking is one of my focus areas."
+  ],
+  "services": [
+    {
+      "title": "Web Developer"
+    },
+    {
+      "title": "Backend Developer"
+    },
+    {
+      "title": "Laravel Developer"
+    },
+    {
+      "title": "Freelancer"
+    }
+  ],
+  "focus": [
+    {
+      "title": "Backend development",
+      "text": "Laravel and Java/Spring Boot, with about 5 years of experience."
+    },
+    {
+      "title": "Fintech and banking",
+      "text": "One of my focus areas."
+    }
+  ],
+  "stack": [
+    {
+      "layer": "Frontend",
+      "items": [
+        {
+          "name": "HTML 5",
+          "icon": "html",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "CSS 3",
+          "icon": "css",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "JavaScript",
+          "icon": "javascript",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "React JS",
+          "icon": "react",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "Bootstrap",
+          "icon": "bootstrap",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "Tailwind CSS",
+          "icon": "tailwind",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "Material UI",
+          "icon": "mui",
+          "note": "",
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "layer": "APIs and backend",
+      "items": [
+        {
+          "name": "PHP",
+          "icon": "php",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "Laravel",
+          "icon": "laravel",
+          "note": "I have about 5 years of Laravel and Java/Spring Boot backend experience.",
+          "confirmed": true
+        },
+        {
+          "name": "Java",
+          "icon": "java",
+          "note": "I have about 5 years of Laravel and Java/Spring Boot backend experience.",
+          "confirmed": true
+        },
+        {
+          "name": "Spring Boot",
+          "icon": "springboot",
+          "note": "I have about 5 years of Laravel and Java/Spring Boot backend experience.",
+          "confirmed": true
+        },
+        {
+          "name": "Node JS",
+          "icon": "nodejs",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "Express.js",
+          "icon": "express",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "WebSocket",
+          "icon": "api",
+          "note": "",
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "layer": "Data",
+      "items": [
+        {
+          "name": "MySQL",
+          "icon": "mysql",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "MongoDB",
+          "icon": "mongodb",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "SQL",
+          "icon": "database",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "postgresql",
+          "note": "",
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "layer": "Tools",
+      "items": [
+        {
+          "name": "Git",
+          "icon": "git",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "GitHub",
+          "icon": "github",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "Figma",
+          "icon": "figma",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "Docker",
+          "icon": "docker",
+          "note": "",
+          "confirmed": true
+        },
+        {
+          "name": "CI/CD",
+          "icon": "pipeline",
+          "note": "",
+          "confirmed": true
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "company": "Tailored Applications",
+      "period": "Jun 2026 - Present",
+      "highlights": [],
+      "current": true
+    },
+    {
+      "role": "Java Backend Developer",
+      "company": "Gateway ICT Solutions",
+      "period": "Feb 2025 - Present",
+      "highlights": [],
+      "current": true
+    },
+    {
+      "role": "Back End Engineer",
+      "company": "Blue Trinity Services",
+      "period": "Apr 2024 - Present",
+      "highlights": [],
+      "current": true,
+      "summary": "Building the Apple Zone ecosystem."
+    },
+    {
+      "role": "Back-End Developer",
+      "company": "Newroz Technologies Limited",
+      "period": "Jul 2021 - Apr 2024",
+      "logo": "newroz.png",
+      "logoBg": "dark",
+      "highlights": [
+        "Developed and maintained web applications using Laravel as the primary back-end framework.",
+        "Addressed and resolved bugs and issues in existing projects, ensuring smooth functionality.",
+        "Took on new projects involving Node.js, React, and Socket.io for real-time communication.",
+        "Collaborated closely with designers, product managers, and fellow developers to deliver high-quality products."
+      ]
+    },
+    {
+      "role": "Intern Back-End Developer",
+      "company": "Jiasaz",
+      "period": "Oct 2020 - Jul 2021",
+      "logo": "jiasaz.png",
+      "logoBg": "dark",
+      "highlights": [
+        "Developed and maintained web applications using Laravel and related technologies.",
+        "Collaborated with cross-functional teams to enhance existing systems and implement new features.",
+        "Gained expertise in Laravel by exploring and learning new features and best practices.",
+        "Ensured responsive design and cross-browser compatibility for seamless user experiences."
+      ]
+    },
+    {
+      "role": "Freelancer",
+      "company": "Freelancer.com",
+      "period": "Apr 2020 - Jun 2021",
+      "logo": "freelancer.png",
+      "logoBg": "light",
+      "highlights": [
+        "Developed and maintained web applications, utilizing various technologies and frameworks.",
+        "Collaborated with cross-functional teams to enhance existing systems and implement new features.",
+        "Took ownership of API development for a mobile application, ensuring seamless integration and optimal performance."
+      ]
+    }
+  ],
+  "contact": {
+    "links": [
+      {
+        "label": "Email",
+        "url": "mailto:abdullbasit99salah@gmail.com",
+        "text": "abdullbasit99salah@gmail.com"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/abdulbasit-dev",
+        "text": "github.com/abdulbasit-dev"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/basit-dev/",
+        "text": "linkedin.com/in/basit-dev"
+      }
+    ]
+  },
+  "cv": "",
+  "education": [
+    {
+      "title": "Bachelor's Degree in Software and Informatics Engineering",
+      "place": "Salahaddin University, College of Engineering",
+      "period": "Nov 2017 - Jun 2021"
+    },
+    {
+      "title": "Front-End Web Development Bootcamp",
+      "place": "Re:Coded (with Flatiron School)",
+      "period": "May 2020 - Oct 2020"
+    }
+  ],
+  "title": "Backend Developer"
+}

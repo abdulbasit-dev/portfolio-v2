@@ -1,0 +1,278 @@
+{
+  "projects": [
+    {
+      "slug": "dalkurd-ticket-sale",
+      "name": "Dalkurd Ticket Sale",
+      "type": "website",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": 1,
+      "summary": "A web platform for the Dalkurd SC team where users can search for and buy tickets. It includes an admin panel for managing tickets and matches.",
+      "cover": "screenshot.webp",
+      "overview": "",
+      "role": "",
+      "problem": "",
+      "solution": "",
+      "features": [],
+      "screenshots": [
+        {
+          "src": "screenshot.webp",
+          "device": "desktop",
+          "caption": ""
+        }
+      ],
+      "stack": [
+        "Laravel",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "challenges": [],
+      "results": [],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://ticket.dalkurdff.app"
+        }
+      ]
+    },
+    {
+      "slug": "tktatiq",
+      "name": "TktatIq",
+      "type": "website",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": 2,
+      "summary": "A web platform for clubs where users can search for and buy tickets from registered clubs. It includes an admin panel for managing tickets and matches.",
+      "cover": "screenshot.webp",
+      "overview": "",
+      "role": "",
+      "problem": "",
+      "solution": "",
+      "features": [],
+      "screenshots": [
+        {
+          "src": "screenshot.webp",
+          "device": "desktop",
+          "caption": ""
+        }
+      ],
+      "stack": [
+        "Laravel",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "challenges": [],
+      "results": [],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://tktatiq.com"
+        }
+      ]
+    },
+    {
+      "slug": "apple-zone",
+      "name": "Apple Zone Ecosystem",
+      "type": "system",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": 3,
+      "summary": "The ecosystem for Apple Zone, which offers Apple products in Iraq.",
+      "cover": "",
+      "overview": "",
+      "role": "I built the whole back end of the project.",
+      "problem": "",
+      "solution": "",
+      "features": [],
+      "screenshots": [],
+      "stack": [],
+      "challenges": [],
+      "results": [],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://www.appleiraq.com/"
+        }
+      ]
+    },
+    {
+      "slug": "smart-contract-system",
+      "name": "Smart Contract System",
+      "type": "system",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": 4,
+      "summary": "An admin panel for a real estate platform where admins can create contracts and manage payments.",
+      "cover": "screenshot.webp",
+      "overview": "",
+      "role": "",
+      "problem": "",
+      "solution": "",
+      "features": [],
+      "screenshots": [
+        {
+          "src": "screenshot.webp",
+          "device": "desktop",
+          "caption": ""
+        }
+      ],
+      "stack": [
+        "Laravel",
+        "MySQL",
+        "Bootstrap"
+      ],
+      "challenges": [],
+      "results": [],
+      "links": []
+    },
+    {
+      "slug": "vin-youtube-cms",
+      "name": "VIN Youtube CMS",
+      "type": "system",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": 5,
+      "summary": "An admin dashboard for VIN TV to manage artists, songs and uploads. It supports multiple roles.",
+      "cover": "screenshot.webp",
+      "overview": "",
+      "role": "",
+      "problem": "",
+      "solution": "",
+      "features": [],
+      "screenshots": [
+        {
+          "src": "screenshot.webp",
+          "device": "desktop",
+          "caption": ""
+        }
+      ],
+      "stack": [
+        "Laravel",
+        "PHP",
+        "Bootstrap"
+      ],
+      "challenges": [],
+      "results": [],
+      "links": []
+    },
+    {
+      "slug": "nawand",
+      "name": "Nawand",
+      "type": "system",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": 6,
+      "summary": "An inventory management system with point of sale (POS), accounting and support for multiple branches.",
+      "cover": "screenshot.webp",
+      "overview": "",
+      "role": "",
+      "problem": "",
+      "solution": "",
+      "features": [],
+      "screenshots": [
+        {
+          "src": "screenshot.webp",
+          "device": "desktop",
+          "caption": ""
+        }
+      ],
+      "stack": [
+        "Next.js",
+        "Supabase",
+        "CSS"
+      ],
+      "challenges": [],
+      "results": [],
+      "links": []
+    },
+    {
+      "slug": "deals",
+      "name": "Deals",
+      "type": "mobile",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": 7,
+      "summary": "The Deals sharing app.",
+      "cover": "",
+      "overview": "",
+      "role": "I built the back-end part of the Deals application.",
+      "problem": "",
+      "solution": "",
+      "features": [],
+      "screenshots": [],
+      "stack": [],
+      "challenges": [],
+      "results": [],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://deals.krd/"
+        }
+      ]
+    },
+    {
+      "slug": "jamana-real-estate",
+      "name": "Jamana Real Estate",
+      "type": "system",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": 8,
+      "summary": "A fully customizable admin system for managing properties for Jamana company.",
+      "cover": "",
+      "overview": "",
+      "role": "",
+      "problem": "",
+      "solution": "",
+      "features": [],
+      "screenshots": [],
+      "stack": [],
+      "challenges": [],
+      "results": [],
+      "links": []
+    },
+    {
+      "slug": "softlecture",
+      "name": "Softlecture",
+      "type": "website",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": 9,
+      "summary": "A simple web app where college students can download lectures and view other resources.",
+      "cover": "screenshot.webp",
+      "overview": "",
+      "role": "",
+      "problem": "",
+      "solution": "",
+      "features": [],
+      "screenshots": [
+        {
+          "src": "screenshot.webp",
+          "device": "desktop",
+          "caption": ""
+        }
+      ],
+      "stack": [
+        "React",
+        "Firebase",
+        "Tailwind CSS"
+      ],
+      "challenges": [],
+      "results": [],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://softlecture.vercel.app/"
+        }
+      ]
+    }
+  ]
+}
