@@ -1,5 +1,29 @@
 {
   "outputDirectory": "public",
   "framework": null,
-  "buildCommand": ""
+  "buildCommand": "",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "basit-dev.vercel.app"
+        }
+      ],
+      "destination": "https://www.basit.dev/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "portfolio-v2-rose-nu.vercel.app"
+        }
+      ],
+      "destination": "https://www.basit.dev/:path*",
+      "permanent": true
+    }
+  ]
 }

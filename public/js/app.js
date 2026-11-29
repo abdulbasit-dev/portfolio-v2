@@ -9,6 +9,7 @@
     mobile: { label: 'Mobile app', plural: 'Mobile Apps', frame: 'phone' }
   };
   let profile = {}, projects = [], filter = 'all', homeScroll = 0, view = null;
+  const homeTitle = document.title; /* the SEO title from index.html */
 
   /* ---------- Safe values ---------- */
   const str = v => (typeof v === 'string' ? v.trim() : '');
@@ -328,7 +329,7 @@
       detail.innerHTML = '';
       home.hidden = false;
       document.body.classList.remove('on-detail');
-      document.title = `${str(profile.name) || 'Basit'} | ${str(profile.title) || 'Portfolio'}`;
+      document.title = homeTitle;
       Trace.init(home);
       if (from !== 'home') Motion.home(home);
       const id = hash.slice(1);
