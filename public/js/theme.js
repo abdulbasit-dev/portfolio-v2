@@ -14,7 +14,7 @@
     const theme = resolve(pref);
     root.dataset.theme = theme;
     root.dataset.pref = pref;
-    meta.content = theme === 'light' ? '#faf7f0' : '#07101f';
+    meta.content = getComputedStyle(root).getPropertyValue('--bg').trim();
     radios.forEach(r => { r.checked = r.value === pref; });
     const next = theme === 'light' ? 'dark' : 'light';
     button.setAttribute('aria-label', `Switch to ${next} theme${pref === 'auto' ? ' (now on Auto)' : ''}`);

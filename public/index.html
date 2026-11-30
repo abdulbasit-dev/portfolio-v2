@@ -33,10 +33,17 @@
   var root = document.documentElement;
   root.dataset.theme = theme;
   root.dataset.pref = pref;
+  var look = 'classic';
+  try { look = localStorage.getItem('light-style') || look; } catch (e) {}
+  root.dataset.light = look;
+  var night = 'navy';
+  try { night = localStorage.getItem('dark-style') || night; } catch (e) {}
+  root.dataset.dark = night;
   document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#faf7f0' : '#07101f';
 })();
 </script>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/designs.css">
 </head>
 <body>
 <a class="skip" href="#main" data-skip>Skip to content</a>
@@ -57,6 +64,9 @@
     </svg>
     <b class="auto-badge" aria-hidden="true">A</b>
   </button>
+  <button class="gear-btn" type="button" aria-label="Choose a design" aria-haspopup="dialog" aria-controls="designs">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7v.2a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2z"/></svg>
+  </button>
 </header>
 
 <dialog id="sheet" aria-label="Menu">
@@ -68,6 +78,22 @@
     <label><input type="radio" name="mode-sheet" value="dark"><span>Dark</span></label>
   </fieldset>
   <button type="button" class="btn ghost close-sheet">Close menu</button>
+</dialog>
+
+<dialog id="designs" aria-labelledby="designs-title">
+  <h2 id="designs-title">Designs</h2>
+  <p>Picking a design switches to its light or dark mode. Your choices are saved on this device.</p>
+  <h3>Light</h3>
+  <fieldset aria-label="Light design">
+    <label><input type="radio" name="light-style" value="classic"><span>Classic</span><span class="swatch" aria-hidden="true"><i style="background:#faf7f0"></i><i style="background:#1b57c9"></i><i style="background:#131c2b"></i></span></label>
+    <label><input type="radio" name="light-style" value="diagram"><span>Diagram</span><span class="swatch" aria-hidden="true"><i style="background:#f3f4fb"></i><i style="background:#5732e6"></i><i style="background:#17133b"></i></span></label>
+  </fieldset>
+  <h3>Dark</h3>
+  <fieldset aria-label="Dark design">
+    <label><input type="radio" name="dark-style" value="navy"><span>Navy</span><span class="swatch" aria-hidden="true"><i style="background:#07101f"></i><i style="background:#37e0ff"></i><i style="background:#e8f0fd"></i></span></label>
+    <label><input type="radio" name="dark-style" value="yellow"><span>Yellow</span><span class="swatch" aria-hidden="true"><i style="background:#0f0b07"></i><i style="background:#ffb31f"></i><i style="background:#f6f5f0"></i></span></label>
+  </fieldset>
+  <button type="button" class="btn close-designs">Done</button>
 </dialog>
 
 <p class="sample-note" hidden>Draft preview: some details are still waiting for confirmation.</p>
@@ -102,6 +128,7 @@
 <script src="js/vendor/gsap.min.js"></script>
 <script src="js/vendor/ScrollTrigger.min.js"></script>
 <script src="js/theme.js"></script>
+<script src="js/designs.js"></script>
 <script src="js/motion.js"></script>
 <script src="js/trace.js"></script>
 <script src="js/features.js"></script>

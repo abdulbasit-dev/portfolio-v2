@@ -31,7 +31,9 @@ window.Trace = (function () {
     const light = !wide.matches;
     home.querySelectorAll('.rail-live, .rail-dot').forEach(el => el.remove());
     const bend = wide.matches ? 16 : 0;
-    const points = sections.map(s => s.querySelector('h1, h2').offsetTop + 18); /* relative to #home */
+    /* Distance from the top of #home, also when a design positions the sections. offsetTop ignores animations. */
+    const topIn = el => { let y = 0; for (; el && el !== home; el = el.offsetParent) y += el.offsetTop; return y; };
+    const points = sections.map(s => topIn(s.querySelector('h1, h2')) + 18);
     let d = `M ${x} ${points[0]}`;
     for (let i = 1; i < points.length; i++) {
       const a = points[i - 1], b = points[i], mid = (a + b) / 2;

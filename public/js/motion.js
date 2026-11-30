@@ -246,7 +246,7 @@ window.Motion = (function () {
     const ro = new ResizeObserver(size);
     const theme = new MutationObserver(colors);
     colors(); size(); ro.observe(canvas);
-    theme.observe(document.documentElement, { attributeFilter: ['data-theme'] });
+    theme.observe(document.documentElement, { attributeFilter: ['data-theme', 'data-light', 'data-dark'] });
     document.addEventListener('visibilitychange', run);
     run();
     cleanups.push(() => { cancelAnimationFrame(frame); ro.disconnect(); theme.disconnect(); document.removeEventListener('visibilitychange', run); canvas.remove(); });
