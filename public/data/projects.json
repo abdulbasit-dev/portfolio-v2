@@ -1,6 +1,97 @@
 {
   "projects": [
     {
+      "slug": "erbil-sc-tickets",
+      "name": "Erbil SC Tickets",
+      "type": "website",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": 0,
+      "summary": "A concept ticket site for Erbil SC where fans pick their seat in a 3D model of the stadium, see the view from it, and check out. It's in Kurdish, Arabic and English.",
+      "cover": "screenshot.webp",
+      "overview": "Most ticket sites show a flat seating chart, so you don't know what you'll see until you're in the stadium. I built this concept for Erbil SC home matches at Franso Hariri Stadium: you fly from the stadium overview to a section, pick seats, and look around from your seat before paying.",
+      "role": "Solo project: design, 3D scene, front end and deployment.",
+      "problem": "Fans buy seats from a flat map with no idea of the view, the roof cover or how far they are from the pitch. Groups also struggle to find seats next to each other.",
+      "solution": "A three.js stadium with about 36,000 clickable seats, a React site around it for matches, club info and checkout, and a view score for every seat. The 3D part loads only on the tickets page, and the site works in Kurdish (default), Arabic and English with a right-to-left layout.",
+      "features": [
+        "3D seat map with camera flights from the overview to a section and into a seat",
+        "Book 1 to 6 seats together, or find the best block for a budget",
+        "View score and notes for every seat, like angled view or under the roof",
+        "Route from the gate to your seat, with toilets, food and exits marked",
+        "Checkout with a 10-minute seat hold and FIB, FastPay, ZainCash or card as options",
+        "E-tickets with gate, stand, row and seat",
+        "Kurdish, Arabic and English, with right-to-left layout",
+        "Matchday mode, day and night games, seat comparison and accessible seating",
+        "Admin mode with demand pricing, a sales heatmap and a venue editor that exports JSON"
+      ],
+      "screenshots": [
+        {
+          "src": "screenshot.webp",
+          "device": "desktop",
+          "caption": "Home page"
+        },
+        {
+          "src": "section.webp",
+          "device": "desktop",
+          "caption": "Section view with free seats in green"
+        },
+        {
+          "src": "seat-view.webp",
+          "device": "desktop",
+          "caption": "View from the selected seats"
+        },
+        {
+          "src": "route.webp",
+          "device": "desktop",
+          "caption": "Route from the gate to the seat"
+        },
+        {
+          "src": "checkout.webp",
+          "device": "desktop",
+          "caption": "Checkout with a seat hold"
+        },
+        {
+          "src": "tickets.webp",
+          "device": "desktop",
+          "caption": "E-tickets"
+        },
+        {
+          "src": "mobile-home.webp",
+          "device": "mobile",
+          "caption": "Home page in Kurdish"
+        },
+        {
+          "src": "mobile-section.webp",
+          "device": "mobile",
+          "caption": "Section view on a phone"
+        }
+      ],
+      "stack": [
+        "React",
+        "Three.js",
+        "Vite",
+        "React Router",
+        "Vercel"
+      ],
+      "challenges": [
+        "Drawing about 36,000 seats smoothly on phones, using instanced meshes and loading the 3D part only when needed",
+        "Keeping one 3D scene alive between pages so selected seats aren't lost",
+        "Right-to-left layout for Kurdish and Arabic, including number ranges like 2006–07 that flip in RTL text"
+      ],
+      "results": [],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://erbil-sc.basit.dev"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/abdulbasit-dev/erbil-sc-tickets"
+        }
+      ]
+    },
+    {
       "slug": "dalkurd-ticket-sale",
       "name": "Dalkurd Ticket Sale",
       "type": "website",
