@@ -8,6 +8,8 @@
     website: { label: 'Website', plural: 'Websites', frame: 'browser' },
     mobile: { label: 'Mobile app', plural: 'Mobile Apps', frame: 'phone' }
   };
+  /* projects with "section": "concepts" are my own idea projects, shown in their own section */
+  const isConcept = p => p.section === 'concepts';
   let profile = {}, projects = [], filter = 'all', homeScroll = 0, view = null;
   const homeTitle = document.title; /* the SEO title from index.html */
 
@@ -102,12 +104,15 @@
       <p class="meta">${[esc(x.place), esc(x.period)].filter(Boolean).join(', ')}</p>${str(x.text) ? `<p>${esc(x.text)}</p>` : ''}</li>`).join('')}</ul>` : '');
     if (experience.length || educationBody) add('experience', 'Career', 'GET /career', Features.careerHtml(experience, esc, strings) + educationBody);
 
-    if (projects.length) {
-      const present = Object.keys(TYPES).filter(t => projects.some(p => p.type === t));
+    const work = projects.filter(p => !isConcept(p)), concepts = projects.filter(isConcept);
+    if (work.length) {
+      const present = Object.keys(TYPES).filter(t => work.some(p => p.type === t));
       const filters = present.length > 1 ? `<div class="filters" role="group" aria-label="Filter projects">
         ${[['all', 'All'], ...present.map(t => [t, TYPES[t].plural])].map(([v, l]) => `<button type="button" data-filter="${v}">${l}</button>`).join('')}</div>` : '';
-      add('projects', 'Projects', 'GET /projects', `${filters}<p class="visually-hidden" aria-live="polite" id="count"></p><ul class="cards">${projects.map(cardHtml).join('')}</ul>`);
+      add('projects', 'Projects', 'GET /projects', `${filters}<p class="visually-hidden" aria-live="polite" id="count"></p><ul class="cards">${work.map(cardHtml).join('')}</ul>`);
     }
+    if (concepts.length) add('concepts', 'Concepts', 'GET /concepts', `<p class="lead section-intro">Projects from my own ideas. I designed and built each one myself, from start to finish. They aren't client work.</p>
+      <ul class="cards concept-cards">${concepts.map(cardHtml).join('')}</ul>`);
 
     const contact = profile.contact || {};
     const links = list(contact.links).filter(l => safeUrl(l.url));
@@ -138,7 +143,7 @@
   function applyFilter(value) {
     filter = value;
     let shown = 0;
-    $$('.cards > li', home).forEach(li => { li.hidden = value !== 'all' && li.dataset.type !== value; if (!li.hidden) shown++; });
+    $$('#projects .cards > li', home).forEach(li => { li.hidden = value !== 'all' && li.dataset.type !== value; if (!li.hidden) shown++; });
     $$('[data-filter]', home).forEach(b => b.setAttribute('aria-pressed', b.dataset.filter === value));
     const count = $('#count');
     if (count) count.textContent = `${shown} ${shown === 1 ? 'project' : 'projects'} shown`;
@@ -150,7 +155,7 @@
     const nav = sections.map(s => `<a href="#${s.id}" data-nav="${s.id}">${s.label}</a>`).join('');
     $('.topnav').innerHTML = nav;
     $('nav', sheet).innerHTML = nav;
-    home.addEventListener('click', e => { const b = e.target.closest('[data-filter]'); if (!b) return; applyFilter(b.dataset.filter); Motion.filtered($$('.cards > li:not([hidden])', home)); });
+    home.addEventListener('click', e => { const b = e.target.closest('[data-filter]'); if (!b) return; applyFilter(b.dataset.filter); Motion.filtered($$('#projects .cards > li:not([hidden])', home)); });
     applyFilter(filter);
     const map = $('.stack-map', home);
     if (map) Features.bindStack(map);
@@ -182,7 +187,7 @@
        <a class="more" href="#experience">See career details</a>`);
 
     if (projects.length) {
-      const top = projects.slice(0, 4);
+      const top = projects.filter(p => !isConcept(p)).slice(0, 4);
       add('/projects', 'What have you built?',
         { projects: projects.map(p => ({ name: p.name, type: TYPES[p.type].label })) },
         `${sample}<ul class="mini-projects">${top.map(p => {
@@ -220,7 +225,8 @@
 
   function renderDetail(slug) {
     const index = projects.findIndex(p => p.slug === slug);
-    const back = '<a class="back" href="#projects">Back to projects</a>';
+    const concept = isConcept(projects.find(p => p.slug === slug) || {});
+    const back = concept ? '<a class="back" href="#concepts">Back to concepts</a>' : '<a class="back" href="#projects">Back to projects</a>';
     if (index === -1) {
       detail.innerHTML = `${back}<h1 tabindex="-1">Project not found</h1><p class="prose">There is no published project at this address. Go back to the project list to choose one.</p>`;
       document.title = 'Project not found | Basit';
@@ -256,12 +262,14 @@
         block('User flow', steps(p.userFlow));
     }
 
-    const prev = projects[(index - 1 + projects.length) % projects.length];
-    const next = projects[(index + 1) % projects.length];
+    const group = projects.filter(x => isConcept(x) === concept), gi = group.indexOf(p);
+    const prev = group[(gi - 1 + group.length) % group.length];
+    const next = group[(gi + 1) % group.length];
 
     detail.innerHTML = `${back}
       <header class="detail-head"><h1 tabindex="-1">${site ? `<a class="title-link" href="${esc(safeUrl(site.url))}" target="_blank" rel="noopener noreferrer">${esc(p.name)}<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens the website)</span></a>` : esc(p.name)}</h1>
-        <p class="meta">${t.label}${p.private ? '<em>Private</em>' : ''}</p>
+        <p class="meta">${t.label}${concept ? '<em class="concept-tag">Concept</em>' : ''}${p.private ? '<em>Private</em>' : ''}</p>
+        ${concept && str(p.conceptNote) ? `<p class="concept-note">${esc(p.conceptNote)}</p>` : ''}
         ${str(p.summary) ? `<p class="lead">${esc(p.summary)}</p>` : ''}</header>
       ${cover ? `<div class="detail-cover ${t.frame}">${frame(t.frame, image(cover, `${p.name} cover`, true))}</div>` : ''}
       ${p.private ? '<p class="notice">This project is private, so screenshots and links are not shown.</p>' : ''}
@@ -276,7 +284,7 @@
       ${block('Challenges', bullets(p.challenges))}
       ${block('Results', bullets(p.results))}
       ${block('Links', links.length ? `<div class="actions">${links.map(l => `<a class="btn ghost" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.label) || 'Open link'}</a>`).join('')}</div>` : '')}
-      ${projects.length > 1 ? `<nav class="pager" aria-label="More projects">
+      ${group.length > 1 ? `<nav class="pager" aria-label="More projects">
         <a href="#/projects/${prev.slug}" rel="prev"><span>Previous project</span><strong>${esc(prev.name)}</strong></a>
         <a href="#/projects/${next.slug}" rel="next"><span>Next project</span><strong>${esc(next.name)}</strong></a></nav>` : ''}`;
     document.title = `${p.name} | ${str(profile.name) || 'Portfolio'}`;

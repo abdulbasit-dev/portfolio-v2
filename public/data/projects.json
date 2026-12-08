@@ -89,7 +89,9 @@
           "label": "Source code",
           "url": "https://github.com/abdulbasit-dev/erbil-sc-tickets"
         }
-      ]
+      ],
+      "section": "concepts",
+      "conceptNote": "A concept project from my own idea. I designed and built it myself; it isn't client work and isn't used by Erbil SC."
     },
     {
       "slug": "dalkurd-ticket-sale",
