@@ -67,6 +67,7 @@ Add one object to `public/data/projects.json` and put its images in `public/asse
 |---|---|
 | `slug`, `name`, `type`, `published` | Required to show a project. `type` is `system`, `website` or `mobile` |
 | `featured`, `private`, `order` | `private` hides images and links on the page |
+| `section`, `conceptNote` | Set `section` to `concepts` to show the project under Concepts (my own idea projects). `conceptNote` is a short note shown on its page |
 | `overview`, `role`, `problem`, `solution` | Text |
 | `features`, `stack`, `challenges`, `results` | Lists of text |
 | `userRoles`, `modules`, `workflow`, `architecture` | Extra fields for systems |
