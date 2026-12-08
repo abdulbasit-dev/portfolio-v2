@@ -2,7 +2,9 @@
 
 My personal portfolio. Scrolling the page follows an API request from the first screen to a `200 OK` at the contact section.
 
-![The portfolio on a desktop screen and two phones, in dark and light themes](docs/mockup.webp)
+![The portfolio in a browser and on two phones, in the Navy dark, Yellow dark and light designs](docs/mockup.webp)
+
+**Live:** [basit.dev](https://basit.dev)
 
 [GitHub](https://github.com/abdulbasit-dev) · [LinkedIn](https://www.linkedin.com/in/basit-dev/)
 
@@ -12,8 +14,10 @@ My personal portfolio. Scrolling the page follows an API request from the first 
 - **Ask my API:** pick a question and get the answer as a card or as JSON
 - **Technology map:** tap a technology to see its layer
 - **Career as versions:** work history shown as a version history
-- **Projects:** filters by type, with a page for each project
+- **Projects:** filters by type, with a page for each project. A project's title links to its website when it has one
+- **Concepts:** a separate section for projects from my own ideas, so they aren't mixed with client work
 - **Themes:** Auto, Light and Dark. Auto uses light from 06:00 to 18:00 on your device
+- **Designs:** the gear menu switches the light design (Classic or Diagram) and the dark design (Navy or Yellow), saved on your device
 - **Mobile first:** designed for small screens, with support for reduced motion
 
 ## Built with
