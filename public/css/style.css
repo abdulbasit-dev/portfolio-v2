@@ -430,3 +430,9 @@ code { font-family: Mono, ui-monospace, monospace; font-size: .85rem; }
 #home #hero h1, #home #hero h1 * { text-shadow: none; }
 .career .no-image { color: var(--muted); }
 :root[data-theme='light'] { --line: #d3c9b5; }
+
+/* project title links to the live site when one is provided */
+.title-link { color: inherit; text-decoration: none; }
+.title-link span[aria-hidden] { font-size: .45em; margin-left: .25em; vertical-align: super; opacity: .55; transition: opacity .2s, transform .2s; display: inline-block; }
+.title-link:hover, .title-link:focus-visible { text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .12em; }
+.title-link:hover span[aria-hidden], .title-link:focus-visible span[aria-hidden] { opacity: 1; transform: translate(2px, -2px); }

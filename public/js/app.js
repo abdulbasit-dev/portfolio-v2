@@ -233,6 +233,8 @@
     }).filter(s => s.url);
     const cover = p.private ? '' : asset(`projects/${p.slug}`, p.cover);
     const links = p.private ? [] : list(p.links).filter(l => safeUrl(l.url));
+    /* the project's own site: a link labelled like "Visit site", not the source code */
+    const site = links.find(l => /visit|site|live|demo|website/i.test(str(l.label)) && !/source|code|github/i.test(str(l.label)));
 
     let special = '';
     if (p.type === 'system') {
@@ -258,7 +260,7 @@
     const next = projects[(index + 1) % projects.length];
 
     detail.innerHTML = `${back}
-      <header class="detail-head"><h1 tabindex="-1">${esc(p.name)}</h1>
+      <header class="detail-head"><h1 tabindex="-1">${site ? `<a class="title-link" href="${esc(safeUrl(site.url))}" target="_blank" rel="noopener noreferrer">${esc(p.name)}<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens the website)</span></a>` : esc(p.name)}</h1>
         <p class="meta">${t.label}${p.private ? '<em>Private</em>' : ''}</p>
         ${str(p.summary) ? `<p class="lead">${esc(p.summary)}</p>` : ''}</header>
       ${cover ? `<div class="detail-cover ${t.frame}">${frame(t.frame, image(cover, `${p.name} cover`, true))}</div>` : ''}
