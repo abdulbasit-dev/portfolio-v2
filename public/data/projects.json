@@ -94,6 +94,87 @@
       "conceptNote": "A concept project from my own idea. I designed and built it myself; it isn't client work and isn't used by Erbil SC."
     },
     {
+      "slug": "demo-solar",
+      "name": "Demo Solar",
+      "type": "website",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": 0.5,
+      "summary": "A demo website for a solar company, with a 3D house that changes with the time of day, the weather and power cuts. It's in Kurdish, Arabic and English.",
+      "cover": "screenshot.webp",
+      "overview": "Many people don't know the difference between on-grid, hybrid and off-grid solar. This demo shows it: visitors change the time, the weather or cut the power, and see what keeps the house running.",
+      "role": "Solo project: design direction, front end and deployment.",
+      "problem": "Solar offers are usually posters and price talk, so a family can't easily tell which system fits their home.",
+      "solution": "A mobile-first site with a three.js house, animated drawings of the three system types, a savings calculator and a quote form that prepares a WhatsApp message.",
+      "features": [
+        "3D house with a time slider, clear, cloudy and rain weather, and a power cut switch",
+        "Live meter showing what the panels produce and what powers the house",
+        "Animated comparison of on-grid, hybrid and off-grid systems",
+        "Savings and system size calculators",
+        "Quote form for WhatsApp",
+        "A still picture while the 3D loads and on weak phones",
+        "Kurdish, Arabic and English, with right-to-left layout"
+      ],
+      "screenshots": [
+        {
+          "src": "screenshot.webp",
+          "device": "desktop",
+          "caption": "Home page"
+        },
+        {
+          "src": "rain.webp",
+          "device": "desktop",
+          "caption": "Rain mode"
+        },
+        {
+          "src": "systems.webp",
+          "device": "desktop",
+          "caption": "System types at night"
+        },
+        {
+          "src": "offers.webp",
+          "device": "desktop",
+          "caption": "Offers"
+        },
+        {
+          "src": "calculator.webp",
+          "device": "desktop",
+          "caption": "Savings calculator"
+        },
+        {
+          "src": "mobile-home.webp",
+          "device": "mobile",
+          "caption": "Home page in Kurdish"
+        },
+        {
+          "src": "mobile-systems.webp",
+          "device": "mobile",
+          "caption": "System types on a phone"
+        }
+      ],
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Three.js",
+        "Vercel"
+      ],
+      "challenges": [
+        "Keeping a 3D scene usable on phones, with lower detail and a still picture as a fallback",
+        "Right-to-left and left-to-right layouts from the same page"
+      ],
+      "results": [],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://demo-solar-site.vercel.app"
+        }
+      ],
+      "section": "concepts",
+      "conceptNote": "A demo with a made-up company. Its numbers, projects and contact details are sample text."
+    },
+    {
       "slug": "dalkurd-ticket-sale",
       "name": "Dalkurd Ticket Sale",
       "type": "website",
