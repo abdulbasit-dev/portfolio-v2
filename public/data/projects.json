@@ -1,6 +1,68 @@
 {
   "projects": [
     {
+      "slug": "zawinama",
+      "name": "Zawinama",
+      "type": "website",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": -1,
+      "summary": "An unofficial Kurdish site where government employees in Erbil type their name to find it in the published land allocation lists.",
+      "cover": "screenshot.webp",
+      "overview": "The land allocation lists were shared as separate spreadsheets and a PDF, which made it hard for people to find their own name. I brought them together into one fast search in Central Kurdish (Sorani), covering more than 28,000 names.",
+      "role": "Solo project: idea, data preparation, front end and deployment.",
+      "problem": "Finding one name meant opening large files, mostly on a phone, and names are often typed with different Arabic and Kurdish letters.",
+      "solution": "A mobile-first React site that searches in the browser, treats look-alike letters as the same, and filters by ministry and area.",
+      "features": [
+        "Search by name or serial number",
+        "Matches spelling differences such as ي and ی or ك and ک",
+        "Filters by ministry and area",
+        "Copy a result's details in one tap",
+        "Right-to-left, mobile-first layout in Kurdish"
+      ],
+      "screenshots": [
+        {
+          "src": "screenshot.webp",
+          "device": "desktop",
+          "caption": "Home page"
+        },
+        {
+          "src": "results.webp",
+          "device": "desktop",
+          "caption": "Search results, shown with sample names"
+        },
+        {
+          "src": "mobile-home.webp",
+          "device": "mobile",
+          "caption": "Home page on a phone"
+        },
+        {
+          "src": "mobile-results.webp",
+          "device": "mobile",
+          "caption": "A result on a phone, with a sample name"
+        }
+      ],
+      "stack": [
+        "React",
+        "Vite",
+        "Vercel"
+      ],
+      "challenges": [
+        "Searching 28,000 records instantly on phones without a server",
+        "Turning spreadsheets and a PDF with broken Kurdish text into one clean dataset"
+      ],
+      "results": [],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://zawinama.basit.dev"
+        }
+      ],
+      "section": "concepts",
+      "conceptNote": "My own idea. It is an unofficial site, not run or endorsed by any government body."
+    },
+    {
       "slug": "erbil-sc-tickets",
       "name": "Erbil SC Tickets",
       "type": "website",
