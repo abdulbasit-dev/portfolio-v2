@@ -16,13 +16,14 @@
       "problem": "Phone cameras change the color of clothes, especially under yellow indoor light, so matching from a photo can go wrong. Generating outfit photos with AI also costs money for every image.",
       "solution": "You tap something white in the photo to correct the light, tap the garment, then confirm or adjust its color. The app scores each pair in the browser and tints neutral garment photos to the confirmed colors, so there is no server and no cost per image.",
       "features": [
-        "Live wardrobe: swipe tops and trousers on a rail and watch the match score change",
+        "Live wardrobe: swipe tops, trousers and shoes on a rail and watch the match score change",
         "Garments swing with spring physics, and a color wheel shows how the pair relates",
         "Shuffle for a new outfit, or share one as an image",
         "Corrects photo color from a white reference, like a sheet of paper",
         "Adjust a color by hand or pick from 22 named colors",
         "Ranks outfits for work, daily wear or evening, with the reasons",
-        "Suggests a shoe color for each outfit",
+        "Picks the best shoes for each outfit, and updates the score if you change them",
+        "Striped and checked clothes with a second color",
         "Photos stay in the browser and are never uploaded",
         "Right-to-left, mobile-first layout in Kurdish, with light and dark themes"
       ],
