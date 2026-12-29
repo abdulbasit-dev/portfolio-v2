@@ -19,6 +19,8 @@
         "Live wardrobe: swipe tops, trousers and shoes on a rail and watch the match score change",
         "Garments swing with spring physics, and a color wheel shows how the pair relates",
         "Shuffle for a new outfit, or share one as an image",
+        "Posing guide: eight poses worn in the chosen outfit, with a camera outline and timer",
+        "Adds many photos at once and finds each garment color automatically",
         "Corrects photo color from a white reference, like a sheet of paper",
         "Adjust a color by hand or pick from 22 named colors",
         "Ranks outfits for work, daily wear or evening, with the reasons",
@@ -34,6 +36,11 @@
           "caption": "Live wardrobe with sample clothes"
         },
         {
+          "src": "pose.webp",
+          "device": "desktop",
+          "caption": "Posing guide, with an AI-generated model wearing the chosen outfit"
+        },
+        {
           "src": "light.webp",
           "device": "desktop",
           "caption": "How a yellow lamp changes a color, and the corrected view"
@@ -47,6 +54,11 @@
           "src": "mobile-home.webp",
           "device": "mobile",
           "caption": "Home page on a phone"
+        },
+        {
+          "src": "mobile-pose.webp",
+          "device": "mobile",
+          "caption": "Posing guide on a phone"
         },
         {
           "src": "mobile-colour.webp",
