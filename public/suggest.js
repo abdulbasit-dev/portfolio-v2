@@ -36,13 +36,19 @@
     more.push(location.origin + location.pathname);
     return { title, message: get('message'), text: `${title}\n\n${get('message')}\n\n${more.join('\n')}` };
   };
-  const open = {
-    whatsapp: m => window.open(`https://wa.me/${PHONE}?text=${encodeURIComponent(m.text)}`, '_blank', 'noopener'),
+  // A real link, not window.open: a page's own code may have replaced that function.
+  const visit = url => {
+    const a = document.createElement('a');
+    a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.hidden = true;
+    document.body.append(a); a.click(); a.remove();
+  };
+  const ways = {
+    whatsapp: m => visit(`https://wa.me/${PHONE}?text=${encodeURIComponent(m.text)}`),
     // Phones open their mail app. Computers often have none, so they get Gmail in the browser.
     gmail: m => {
       const s = encodeURIComponent(m.title), b = encodeURIComponent(m.text);
       if (matchMedia('(pointer:coarse)').matches) location.href = `mailto:${MAIL}?subject=${s}&body=${b}`;
-      else window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(MAIL)}&su=${s}&body=${b}`, '_blank', 'noopener');
+      else visit(`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(MAIL)}&su=${s}&body=${b}`);
     },
     copy: m => navigator.clipboard.writeText(m.text)
   };
@@ -54,13 +60,13 @@
       form.dispatchEvent(new CustomEvent('suggest:empty', { bubbles: true }));
       return false;
     }
-    await open[by](m); say(form, by);
+    await ways[by](m); say(form, by);
     form.dispatchEvent(new CustomEvent('suggest:sent', { bubbles: true, detail: { by } }));
     return true;
   }
   document.addEventListener('click', e => {
     const b = e.target.closest?.('[data-send]'), form = b?.closest('[data-suggest]');
-    if (form && open[b.dataset.send]) { e.preventDefault(); send(form, b.dataset.send); }
+    if (form && ways[b.dataset.send]) { e.preventDefault(); send(form, b.dataset.send); }
   });
   // Enter in the name field must not reload the page.
   document.addEventListener('submit', e => { if (e.target.matches?.('[data-suggest]')) e.preventDefault(); });
