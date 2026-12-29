@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Suggestion form starter</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14161c);--ink:light-dark(#191c22,#eef0f4);--panel:light-dark(#f1f3f7,#1f232c);--line:light-dark(#8a92a3,#717b8f);--main:#1b57c9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}main{max-width:720px;margin:auto;padding:40px 16px}h1{font-size:32px;line-height:1.25;margin:0 0 6px}pre{background:var(--panel);padding:18px;border-radius:14px;overflow:auto;font-size:14px;line-height:1.55}
+/* starter: change anything below */
+.suggest{display:grid;gap:12px;padding:22px;border-radius:20px;background:var(--panel);margin:22px 0}.suggest h2{margin:0;font-size:24px}
+.suggest textarea,.suggest input,.suggest select{font:inherit;color:inherit;background:var(--bg);width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px}.suggest textarea{min-height:130px;resize:vertical}.suggest [aria-invalid=true]{border-color:#d0342c}
+.suggest div{display:flex;flex-wrap:wrap;gap:10px}.suggest button{flex:1 1 180px;min-height:52px;border:0;border-radius:12px;font:inherit;font-weight:700;background:var(--main);color:#fff;cursor:pointer}.suggest [data-send=whatsapp]{background:#137a43}.suggest [data-status]{margin:0;min-height:1.6em}
+</style></head><body><main>
+<h1>Suggestion form starter</h1><p>Copy the form, then change its layout, text and CSS for each project. The sending code stays in one shared file.</p>
+<form class="suggest" data-suggest="Starter page" id="f">
+  <h2>Got a suggestion?</h2>
+  <select name="kind" aria-label="Message type"><option>Suggestion</option><option>Problem</option><option>Question</option></select>
+  <textarea name="message" aria-label="Your message" placeholder="Your message"></textarea>
+  <input name="name" aria-label="Your name" placeholder="Your name (optional)" autocomplete="name">
+  <div><button type="button" data-send="whatsapp">Send on WhatsApp</button><button type="button" data-send="gmail">Send by email</button></div>
+  <p data-status role="status"></p>
+</form>
+<pre id="c"></pre></main>
+<script>c.textContent=f.outerHTML.replace(' id="f"','')+'\n\n<script src="https://www.basit.dev/suggest.js" defer><\/script>'</script>
+<script src="/suggest.js" defer></script></body></html>

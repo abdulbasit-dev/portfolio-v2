@@ -26,6 +26,8 @@
         "Ranks outfits for work, daily wear or evening, with the reasons",
         "Picks the best shoes for each outfit, and updates the score if you change them",
         "Striped and checked clothes with a second color",
+        "Men's clothes, and modest women's clothes with hijab, abaya, dress, manto, tunic and skirt",
+        "Open the wardrobe in another browser with a link or a file",
         "Photos stay in the browser and are never uploaded",
         "Right-to-left, mobile-first layout in Kurdish, with light and dark themes"
       ],
@@ -54,6 +56,11 @@
           "src": "mobile-home.webp",
           "device": "mobile",
           "caption": "Home page on a phone"
+        },
+        {
+          "src": "mobile-women.webp",
+          "device": "mobile",
+          "caption": "Women's wardrobe with hijab, dress and shoes"
         },
         {
           "src": "mobile-pose.webp",

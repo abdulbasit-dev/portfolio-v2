@@ -89,3 +89,7 @@ Everything else is in `public/data/profile.json`: introduction, technology stack
 ## Credits
 
 Technology icons are partly from [Simple Icons](https://simpleicons.org). Logos and trademarks belong to their owners. GSAP is used under its [standard license](https://gsap.com/standard-license).
+
+## Suggestion forms
+
+`public/suggest.js` sends suggestion forms from any of my sites to my WhatsApp or Gmail. Each project draws its own form and only marks it with `data-suggest`, `name` and `data-send`; the file's first comment lists them. A starter to copy is at https://www.basit.dev/suggest.html. A change to this file reaches every project that loads it.
