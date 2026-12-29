@@ -14,8 +14,11 @@
       "overview": "Hawrang means \"matching color\" in Kurdish. You photograph the clothes you already own, and it ranks every top and trouser pair for work, daily wear or an evening out. The whole app is in Central Kurdish (Sorani).",
       "role": "Solo project: idea, design, front end and deployment.",
       "problem": "Phone cameras change the color of clothes, especially under yellow indoor light, so matching from a photo can go wrong. Generating outfit photos with AI also costs money for every image.",
-      "solution": "You tap something white in the photo to correct the light, tap the garment, then confirm or adjust its color. The app scores each pair in the browser and draws the outfit in those colors, so there is no server and no cost per image.",
+      "solution": "You tap something white in the photo to correct the light, tap the garment, then confirm or adjust its color. The app scores each pair in the browser and tints neutral garment photos to the confirmed colors, so there is no server and no cost per image.",
       "features": [
+        "Live wardrobe: swipe tops and trousers on a rail and watch the match score change",
+        "Garments swing with spring physics, and a color wheel shows how the pair relates",
+        "Shuffle for a new outfit, or share one as an image",
         "Corrects photo color from a white reference, like a sheet of paper",
         "Adjust a color by hand or pick from 22 named colors",
         "Ranks outfits for work, daily wear or evening, with the reasons",
@@ -27,12 +30,17 @@
         {
           "src": "screenshot.webp",
           "device": "desktop",
-          "caption": "Best match, shown with sample clothes"
+          "caption": "Live wardrobe with sample clothes"
         },
         {
-          "src": "pairs.webp",
+          "src": "light.webp",
           "device": "desktop",
-          "caption": "Ranked evening outfits and the wardrobe"
+          "caption": "How a yellow lamp changes a color, and the corrected view"
+        },
+        {
+          "src": "closet.webp",
+          "device": "desktop",
+          "caption": "The wardrobe, shown with sample clothes"
         },
         {
           "src": "mobile-home.webp",
@@ -53,7 +61,8 @@
       ],
       "challenges": [
         "Getting a usable garment color from photos taken in poor light",
-        "Scoring outfits by contrast, color harmony and occasion without an AI model"
+        "Scoring outfits by contrast, color harmony and occasion without an AI model",
+        "Making one neutral garment photo look right in any color, from white to near black"
       ],
       "results": [],
       "links": [
