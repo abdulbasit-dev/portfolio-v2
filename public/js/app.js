@@ -41,7 +41,7 @@
     e.target.replaceWith(note);
   }, true);
 
-  const frame = (kind, inner) => `<div class="frame ${kind}">${kind === 'phone' ? '' : '<i class="chrome"><b></b><b></b><b></b></i>'}<div class="screen">${inner}</div></div>`;
+  const frame = (kind, inner) => `<div class="frame ${kind}">${kind === 'phone' || kind === 'plain' ? '' : '<i class="chrome"><b></b><b></b><b></b></i>'}<div class="screen">${inner}</div></div>`;
 
   function section(id, route, title, body) {
     return `<section id="${id}" data-route="${route}" aria-labelledby="${id}-title">
@@ -131,7 +131,7 @@
     const t = TYPES[p.type];
     const cover = p.private ? '' : asset(`projects/${p.slug}`, p.cover);
     const stage = p.private || cover
-      ? `<div class="stage">${frame(t.frame, p.private ? '<span class="no-image">Private project</span>' : image(cover, ''))}</div>` : '';
+      ? `<div class="stage">${frame(p.coverFrame === 'plain' ? 'plain' : t.frame, p.private ? '<span class="no-image">Private project</span>' : image(cover, ''))}</div>` : '';
     return `<li data-type="${p.type}"><a class="card${stage ? '' : ' text-only'}" href="#/projects/${p.slug}">${stage}
       <div class="card-text"><h3>${esc(p.name)}</h3>
       <p class="meta">${t.label}${p.featured ? '<em>Featured</em>' : ''}${p.private ? '<em>Private</em>' : ''}</p>
@@ -271,7 +271,7 @@
         <p class="meta">${t.label}${concept ? '<em class="concept-tag">Concept</em>' : ''}${p.private ? '<em>Private</em>' : ''}</p>
         ${concept && str(p.conceptNote) ? `<p class="concept-note">${esc(p.conceptNote)}</p>` : ''}
         ${str(p.summary) ? `<p class="lead">${esc(p.summary)}</p>` : ''}</header>
-      ${cover ? `<div class="detail-cover ${t.frame}">${frame(t.frame, image(cover, `${p.name} cover`, true))}</div>` : ''}
+      ${cover ? `<div class="detail-cover ${t.frame}">${frame(p.coverFrame === 'plain' ? 'plain' : t.frame, image(cover, `${p.name} cover`, true))}</div>` : ''}
       ${p.private ? '<p class="notice">This project is private, so screenshots and links are not shown.</p>' : ''}
       ${block('Overview', para(p.overview))}
       ${block('My role', para(p.role))}
