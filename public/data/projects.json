@@ -102,17 +102,18 @@
       "published": true,
       "private": false,
       "order": -1,
-      "summary": "An unofficial Kurdish site where government employees in Erbil type their name to find it in the published land allocation lists.",
+      "summary": "An unofficial Kurdish site where government employees in Erbil and Sulaymaniyah type their name to find it in the published land allocation lists.",
       "cover": "screenshot.webp",
-      "overview": "The land allocation lists were shared as separate spreadsheets and a PDF, which made it hard for people to find their own name. I brought them together into one fast search in Central Kurdish (Sorani), covering more than 28,000 names.",
+      "overview": "The land allocation lists were shared as separate spreadsheets and PDFs, which made it hard for people to find their own name. I brought them together into one fast search in Central Kurdish (Sorani), covering more than 95,000 names, with plot maps for some areas.",
       "role": "Solo project: idea, data preparation, front end and deployment.",
       "problem": "Finding one name meant opening large files, mostly on a phone, and names are often typed with different Arabic and Kurdish letters.",
-      "solution": "A mobile-first React site that searches in the browser, treats look-alike letters as the same, and filters by ministry and area.",
+      "solution": "A mobile-first React site that searches on the server, treats look-alike letters as the same, filters by city, ministry and area, and shows plots on a map.",
       "features": [
         "Search by name or serial number",
         "Matches spelling differences such as ي and ی or ك and ک",
-        "Filters by ministry and area",
+        "Filters by city, ministry and area",
         "Copy a result's details in one tap",
+        "Plot maps that show where a piece of land is",
         "Right-to-left, mobile-first layout in Kurdish"
       ],
       "screenshots": [
@@ -143,8 +144,8 @@
         "Vercel"
       ],
       "challenges": [
-        "Searching 28,000 records instantly on phones without a server",
-        "Turning spreadsheets and a PDF with broken Kurdish text into one clean dataset"
+        "Keeping search over 95,000 records quick on phones without sending the whole list to the browser",
+        "Turning spreadsheets and PDFs with broken Kurdish text into one clean dataset"
       ],
       "results": [],
       "links": [
