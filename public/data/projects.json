@@ -1,6 +1,79 @@
 {
   "projects": [
     {
+      "slug": "pocketly",
+      "name": "Pocketly",
+      "type": "website",
+      "featured": false,
+      "published": true,
+      "private": false,
+      "order": -3,
+      "summary": "A mobile-first expense tracker in Iraqi dinar, where a month starts and ends on the day you choose.",
+      "cover": "screenshot.webp",
+      "overview": "Pocketly tracks what you have left to spend. You add money, log expenses in a few taps, and conclude the month whenever you want. The next month starts from that day.",
+      "role": "Solo project: idea, design, front end, database and deployment.",
+      "problem": "Most expense apps reset on the 1st of the month. That splits your spending in the wrong place when your own month starts on a different day each time.",
+      "solution": "Only the start date of each month is stored. A month ends the day before the next one starts, so every entry falls in the right month by its date, even after a date is changed.",
+      "features": [
+        "Conclude a month on any day and start the next one",
+        "Add more money to spend at any time, and carry over what is left",
+        "Quick entry with a 000 key for dinar amounts",
+        "Edit, copy and delete entries, with undo",
+        "Your own categories, with optional limits",
+        "Compare spending between months",
+        "Accounts with username and password",
+        "Light and dark themes"
+      ],
+      "screenshots": [
+        {
+          "src": "screenshot.webp",
+          "device": "desktop",
+          "caption": "A concluded month, with sample data"
+        },
+        {
+          "src": "mobile-home.webp",
+          "device": "mobile",
+          "caption": "Home on a phone, with sample data"
+        },
+        {
+          "src": "mobile-add.webp",
+          "device": "mobile",
+          "caption": "Adding an expense"
+        },
+        {
+          "src": "mobile-conclude.webp",
+          "device": "mobile",
+          "caption": "Concluding a month"
+        },
+        {
+          "src": "mobile-dark.webp",
+          "device": "mobile",
+          "caption": "Dark theme"
+        }
+      ],
+      "stack": [
+        "JavaScript",
+        "CSS",
+        "Supabase",
+        "PostgreSQL",
+        "Vercel"
+      ],
+      "challenges": [
+        "Months of different lengths that stay correct when an entry or a start date changes",
+        "Logging in by username without exposing anyone's email",
+        "Showing changes at once, and taking them back if saving fails"
+      ],
+      "results": [],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://pocketly.basit.dev"
+        }
+      ],
+      "section": "concepts",
+      "conceptNote": "My own idea, built as a first version."
+    },
+    {
       "slug": "hawrang",
       "name": "Hawrang",
       "type": "website",
