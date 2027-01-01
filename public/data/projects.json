@@ -22,6 +22,7 @@
         "Your own categories, with optional limits",
         "Compare spending between months",
         "Accounts with username and password",
+        "English and Kurdish (Sorani), switchable at any time",
         "Light and dark themes"
       ],
       "screenshots": [
@@ -49,6 +50,11 @@
           "src": "mobile-dark.webp",
           "device": "mobile",
           "caption": "Dark theme"
+        },
+        {
+          "src": "mobile-kurdish.webp",
+          "device": "mobile",
+          "caption": "The Kurdish version"
         }
       ],
       "stack": [
