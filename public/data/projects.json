@@ -8,7 +8,7 @@
       "published": true,
       "private": false,
       "order": -3,
-      "summary": "A mobile-first expense tracker in Iraqi dinar, where a month starts and ends on the day you choose.",
+      "summary": "A mobile-first expense tracker in Iraqi dinar and US dollar, where a month starts and ends on the day you choose.",
       "cover": "screenshot.webp",
       "overview": "Pocketly tracks what you have left to spend. You add money, log expenses in a few taps, and conclude the month whenever you want. The next month starts from that day.",
       "role": "Solo project: idea, design, front end, database and deployment.",
@@ -17,7 +17,8 @@
       "features": [
         "Conclude a month on any day and start the next one",
         "Add more money to spend at any time, and carry over what is left",
-        "Quick entry with a 000 key for dinar amounts",
+        "Quick-add categories on the home screen, and a keypad with a 000 key",
+        "Dinar, dollar or both, each with its own balance",
         "Edit, copy and delete entries, with undo",
         "Your own categories, with optional limits",
         "Compare spending between months",
